@@ -16,6 +16,7 @@ const userView = (user) => ({
   email: user.email,
   role: user.role || "customer",
   area: user.area || "",
+  image: user.image || "",
   createdAt: user.createdAt,
 });
 
